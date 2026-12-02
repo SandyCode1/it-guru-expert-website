@@ -88,7 +88,8 @@ function Navbar() {
 
         <div className="brand-name">
           <strong>IT GURU EXPERT</strong>
-          <span> TECHNOLOGY • TRAINING • CONSULTING</span>
+          {/* <span> TECHNOLOGY • TRAINING • CONSULTING</span> */}
+            <small>TECHNOLOGY • TRAINING • CONSULTING</small>
         </div>
       </a>
 
